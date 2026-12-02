@@ -15,25 +15,25 @@ I leverage leading frameworks and technologies—such as React, Vue, and Angular
 
 </br>
 
-<h3>🧰 Languages and Tools:</h3>
+<h3>🧰 Tech stack:</h3>
 
-![ReactNativeExpo](https://shields.io/badge/-ReactNative+Expo-151517)&nbsp;
-![React](https://shields.io/badge/-React-blue)&nbsp;
-![Angular](https://shields.io/badge/-Angular-c3002f)&nbsp;
-![Vue](https://shields.io/badge/-Vue-3fb27f)&nbsp;
-![NuxtJS](https://shields.io/badge/-Nuxt-00dc82)&nbsp;
-![NestJS](https://shields.io/badge/-NestJS-ea2845)&nbsp;
-![TypeScript](https://shields.io/badge/-TypeScript-2f74c0)&nbsp;
-![JavaScript](https://shields.io/badge/-JavaScript-fcdc00)&nbsp;
+![ReactNativeExpo](https://shields.io/badge/-ReactNative+Expo-151517?style=flat&logo=expo&logoColor=white)&nbsp;
+![React](https://shields.io/badge/-React-blue?style=flat&logo=react&logoColor=white)&nbsp;
+![NextJS](https://img.shields.io/badge/Next-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Angular](https://shields.io/badge/-Angular-c3002f?style=flat&logo=angular&logoColor=white)&nbsp;
+![Vue](https://shields.io/badge/-Vue-194506?style=flat&logo=vuedotjs&logoColor=white)&nbsp;
+![NuxtJS](https://shields.io/badge/-Nuxt-194506?style=flat&logo=nuxt&logoColor=white)&nbsp;
+![NestJS](https://shields.io/badge/-NestJS-ea2845?style=flat&logo=nestjs&logoColor=white)&nbsp;
+![TypeScript](https://shields.io/badge/-TypeScript-2f74c0?style=flat&logo=typescript&logoColor=white)&nbsp;
+![JavaScript](https://shields.io/badge/-JavaScript-fcdc00?style=flat&logo=javascript&logoColor=black)&nbsp;
 -
-![PostgreSQL](https://shields.io/badge/-PostgreSQL-31648c)&nbsp;
-![SQLite](https://shields.io/badge/-SQLite-3446eb)&nbsp;
-![MSSQL](https://shields.io/badge/-MSSQL-7c1014)&nbsp;
-![DrizzleORM](https://shields.io/badge/-DrizzleORM-194506)&nbsp;
-![Prisma](https://shields.io/badge/-Prisma-9c1b08)&nbsp;
-![TypeORM](https://shields.io/badge/-TypeORM-ed5f07)&nbsp;
-![GraphQL](https://shields.io/badge/-GrapgQL-e10098)&nbsp;
-![Git](https://shields.io/badge/-Git-e24329)&nbsp;
+![PostgreSQL](https://shields.io/badge/-PostgreSQL-31648c?style=flat&logo=postgresql&logoColor=white)&nbsp;
+![SQLite](https://shields.io/badge/-SQLite-3446eb?style=flat&logo=sqlite&logoColor=white)&nbsp;
+![DrizzleORM](https://shields.io/badge/-DrizzleORM-194506?style=flat&logo=drizzle&logoColor=white)&nbsp;
+![Prisma](https://shields.io/badge/-Prisma-9c1b08?style=flat&logo=prisma&logoColor=white)&nbsp;
+![TypeORM](https://shields.io/badge/-TypeORM-ed5f07?style=flat&logo=typeorm&logoColor=white)&nbsp;
+![GraphQL](https://shields.io/badge/-GrapgQL-e10098?style=flat&logo=graphql&logoColor=white)&nbsp;
+![Git](https://shields.io/badge/-Git-e24329?style=flat&logo=git&logoColor=white)&nbsp;
 
 ![HTML5](https://shields.io/badge/-HTML5-orange)&nbsp;
 ![CSS3](https://shields.io/badge/-CSS3-blue)&nbsp;
