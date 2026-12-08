@@ -9,7 +9,7 @@ I leverage leading frameworks and technologies—such as React, Vue, and Angular
 
 - 💬  Feel free to reach out to me for Any opportunity full-time or part-time.
 
-- ✉️ You can shoot me an email at nateghixyz in gmail.
+- ✉️ You can use [LinkedIn](https://www.linkedin.com/in/amin-nateghi/) to connect with me.
 
 - 📄 If you would like to know more about me, please look at my [WebSite](https://nateghi.xyz/)
 
